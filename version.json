@@ -1,0 +1,18 @@
+{
+    "version":  "1.0.1.0",
+    "download_url":  "https://github.com/ItIsInx/EzorChecker/releases/download/v1.0.1.0/update.zip",
+    "mandatory":  true,
+    "password":  "AAnfZKJaCZqkzPioqp/1G33IX+/NivQg3QN9yhz02kw=",
+    "sha256":  "D7BD2E7D3726FDACDF9F14275AA5974C7CA4464652BE47D1D323951C6C695826",
+    "changelog":  [
+                      "**EzorFuscator v1.0.1.0 released**                `Nov 27, 2026`",
+                      "",
+                      "⚙️ **Core**",
+                      "↓",
+                      "`Improvements` ↘",
+                      "• General improvements",
+                      "↓",
+                      "`Fixes` ↘",
+                      "• Minor bug fixes"
+                  ]
+}
