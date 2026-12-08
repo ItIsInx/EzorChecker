@@ -1,9 +1,9 @@
 {
-    "version": "1.0.1.0",
-    "download_url": "https://github.com/ItIsInx/EzorChecker/releases/download/v1.0.1.0/update.zip",
-    "mandatory": true,
-    "password": "yppmHoPRqkaxVQoyJ2mvLTJIsC28BQtLAXDAEWAoSTw=",
-    "sha256": "6E794B90A081DE3CC192F1C7F8B49E2AEC0EC3BFA0FAA1A9AC99D92143F9E16E",
+    "version":  "1.0.1.0",
+    "download_url":  "https://github.com/ItIsInx/EzorChecker/releases/download/v1.0.1.0/update.zip",
+    "mandatory":  true,
+    "password":  "ojwWkI4qo4mr6Wu2Nmsc7w9LaiF7v/XyE0IKBFMJu8M=",
+    "sha256":  "44AB81E6B56F1F484DB4F0137A9A4A80AD5F5C36FD0905729C72ACA241452B9E",
     "changelog": [
         "**EzorFuscator v1.0.1.0 released**                `Dec 08, 2026`",
         "",
