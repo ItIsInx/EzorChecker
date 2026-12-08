@@ -1,12 +1,24 @@
 {
-    "version":  "1.0.0.0",
-    "download_url":  "https://github.com/ItIsInx/EzorChecker/releases/download/v1.0.0.0/update.zip",
-    "mandatory":  true,
-    "password":  "AAnfZKJaCZqkzPioqp/1G33IX+/NivQg3QN9yhz02kw=",
-    "sha256":  "D7BD2E7D3726FDACDF9F14275AA5974C7CA4464652BE47D1D323951C6C695826",
-    "changelog":  [
-                      "**EzorFuscator v1.0.0.0 released**                `Dec 7, 2026`",
-                      "",
-                      "First release ;)",
-                  ]
+    "version": "1.0.1.0",
+    "download_url": "https://github.com/ItIsInx/EzorChecker/releases/download/v1.0.1.0/update.zip",
+    "mandatory": true,
+    "password": "yppmHoPRqkaxVQoyJ2mvLTJIsC28BQtLAXDAEWAoSTw=",
+    "sha256": "6E794B90A081DE3CC192F1C7F8B49E2AEC0EC3BFA0FAA1A9AC99D92143F9E16E",
+    "changelog": [
+        "**EzorFuscator v1.0.1.0 released**                `Dec 08, 2026`",
+        "",
+        "⚙️ **Core**",
+        "↓",
+        "`Improvements` ↘",
+        "• Embedded & auto-installed Orbitron and Bahnschrift UI fonts with instant in-memory fallback",
+        "• Simplified Anti-Crack into a direct toggle",
+        "• Added full state & cache cleanup between obfuscation runs",
+        "↓",
+        "`Fixes` ↘",
+        "• Fixed Session.dat & Settings.ini not saving without admin rights (moved to %LOCALAPPDATA%)",
+        "• Fixed file/folder locks on DLLs loaded in Embed DLLs",
+        "• Fixed Packer + VM JIT crash & Packer + Reference Proxy compatibility",
+        "• Fixed VM stability issues (Generics, JITWriter branches, Parallel.For race, AntiDecompiler & CodeEncryption ordering)",
+        "• Fixed HttpSecurity IL stack corruption"
+    ]
 }
