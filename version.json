@@ -1,24 +1,19 @@
 {
-    "version":  "1.0.1.0",
-    "download_url":  "https://github.com/ItIsInx/EzorChecker/releases/download/v1.0.1.0/update.zip",
+    "version":  "1.1.0.0",
+    "download_url":  "https://github.com/ItIsInx/EzorChecker/releases/download/v1.1.0.0/update.zip",
     "mandatory":  true,
-    "password":  "ojwWkI4qo4mr6Wu2Nmsc7w9LaiF7v/XyE0IKBFMJu8M=",
-    "sha256":  "44AB81E6B56F1F484DB4F0137A9A4A80AD5F5C36FD0905729C72ACA241452B9E",
-    "changelog": [
-        "**EzorFuscator v1.0.1.0 released**                `Dec 08, 2026`",
-        "",
-        "⚙️ **Core**",
-        "↓",
-        "`Improvements` ↘",
-        "• Embedded & auto-installed Orbitron and Bahnschrift UI fonts with instant in-memory fallback",
-        "• Simplified Anti-Crack into a direct toggle",
-        "• Added full state & cache cleanup between obfuscation runs",
-        "↓",
-        "`Fixes` ↘",
-        "• Fixed Session.dat & Settings.ini not saving without admin rights (moved to %LOCALAPPDATA%)",
-        "• Fixed file/folder locks on DLLs loaded in Embed DLLs",
-        "• Fixed Packer + VM JIT crash & Packer + Reference Proxy compatibility",
-        "• Fixed VM stability issues (Generics, JITWriter branches, Parallel.For race, AntiDecompiler & CodeEncryption ordering)",
-        "• Fixed HttpSecurity IL stack corruption"
-    ]
+    "password":  "ztmn5fvuhyqXFv4tsftY/rAtJOeb7TFdWBa9dDOhuYg=",
+    "sha256":  "A9B26193BA417AC49DAF8FD6BCDADDC28A7FEE9F961BE77D951705A9B5B2771F",
+   "changelog": [
+    "**EzorFuscator v1.1.0.0 released**                `Dec 10, 2026`",
+    "",
+    "**Core**",
+    "↓",
+    "`Improvements` ↘",
+    "• Core Protection Upgrade: Major security and stealth enhancements across the Native Packer and Ezor VM engine.",
+    "↓",
+    "`Fixes` ↘",
+    "• UI & Resource Stability: Resolved visual and asset rendering issues across WinForms, WPF, and modern UI apps.",
+    "• Runtime Compatibility: Fixed secure networking issues in protected .NET Framework builds."
+]
 }
