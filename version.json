@@ -1,26 +1,20 @@
 {
-    "version": "1.3.0.0",
-    "download_url": "https://github.com/ItIsInx/EzorChecker/releases/download/v1.3.0.0/update.zip",
+    "version": "1.4.0.0",
+    "download_url": "https://github.com/ItIsInx/EzorChecker/releases/download/v1.4.0.0/update.zip",
     "mandatory": true,
-    "password": "qitGcrr6cWRfA9v7cZZIGizR6dGK7tbYYR1+RZ7qCxw=",
-    "sha256": "10E9D0931A290F73C53443438B6B752E130862982750E2E8C9FA65B95B6EAFA6",
+    "password": "40wNgo4iCjAohqATjghsxs9G0zhAwrk8WZN2/wKGRwg=",
+    "sha256": "05AA96119718B5E48F450AE630208AD5B7CA13953FD4B2775FC43CE7AF45EF60",
     "changelog": [
-        "**EzorFuscator v1.3.0.0 released**                `Dec 15, 2026`",
+        "**EzorFuscator v1.4.0.0 released**                `Dec 17, 2026`",
         "",
-        "🛡️ **Security & Hardening**",
+        "📦 **Packer**",
         "↓",
         "`Improvements` ↘",
-        "• Hardened VM architecture, native execution paths, and per-build polymorphic encoding",
-        "• Strengthened anti-analysis, runtime integrity checks, and in-memory state hygiene against dynamic tracing",
-        "• Upgraded Native Packer polymorphism, metadata randomization, and x86/x64 precompiled templates",
-        "• Expanded runtime loader and bootstrap protection coverage",
+        "• Hardened native loader key derivation and payload decryption paths against static analysis",
         "",
-        "⚡ **Stability & Performance**",
+        "🛡️ **VM**",
         "↓",
         "`Improvements` ↘",
-        "• Optimized startup key derivation speed",
-        "↓",
-        "`Fixes` ↘",
-        "• Fixed deferred JIT memory-protection conflicts in packed desktop apps"
+        "• Strengthened native VM instruction decoding and runtime coupling with the native loader"
     ]
 }
