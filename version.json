@@ -1,18 +1,27 @@
 {
-    "version": "1.6.0.0",
-    "download_url": "https://github.com/ItIsInx/EzorChecker/releases/download/v1.6.0.0/update.zip",
+    "version": "1.6.1.0",
+    "download_url": "https://github.com/ItIsInx/EzorChecker/releases/download/v1.6.1.0/update.zip",
     "mandatory": true,
-    "password": "toRgVHElyHUE7FjRC8OY6G4RxjiAR9+w8PNdO1y7e+E=",
-    "sha256": "FE8BDE1603D948722B35482EE0EE37E4C57DEF4B8E5CCB52CA6EEE185E1A5B93",
+    "password": "3rzS8WJ4Ga4qW/nPY3TgIpY1uqC0kfQ5m3L55JUVUzA=",
+    "sha256": "39052A87D89D3080F3DA22B56EFA27BCF6628B96152341B0C078B29BEE14BC29",
     "changelog": [
-        "**EzorFuscator v1.6.0.0 released**                `Dec 21, 2026`",
+        "**EzorFuscator v1.6.1.0 released**                `Dec 22, 2026`",
         "",
-        "**Security & Protection**",
+        "**Security & Hardening**",
         "↓",
         "`Improvements` ↘",
-        "• Enforced mandatory native protection checks across protected executables and libraries",
-        "• Hardened virtual machine startup integrity verification",
-        "• Strengthened termination handling across critical protection paths",
-        "• Improved detection alert delivery with immediate process shutdown"
+        "• Security Hardening: Added internal security enhancements across protection layers",
+        "• Packer: Hardened native loader stub against memory dumping, patching, and external tampering",
+        "• Anti-Debug: Strengthened debugger detection coverage and runtime enforcement across protection layers",
+        "• Anti-Hook: Expanded syscall integrity verification to cover additional critical system APIs",
+        "",
+        "**Compatibility & Stability**",
+        "↓",
+        "`Improvements` ↘",
+        "• Native Packer & VM Compatibility: Improved startup stability and in-memory execution reliability for large and virtualized assemblies",
+        "• Assembly Path Resolution: Refined path handling for packed executables while preserving standard behavior for dynamically loaded assemblies",
+        "↓",
+        "`Fixes` ↘",
+        "• Stability: Reduced false positives in runtime environment checks"
     ]
 }
